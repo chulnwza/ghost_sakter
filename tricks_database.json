@@ -1,0 +1,2271 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "ruleset": "berrics_game_of_skate",
+    "description": "Master trick database for Game of Skate simulation. All tricks are Berrics-legal flat ground only.",
+    "total_tricks": 113,
+    "last_updated": "2025-01-01"
+  },
+  "tricks": [
+    {
+      "trick_id": "ollie",
+      "canonical_name": "Ollie",
+      "aliases": ["jump"],
+      "stance": "regular",
+      "base_trick_id": "ollie",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 1.5, "scale": "1-10", "notes": "foundation of all flatground tricks"},
+      "relationships": {
+        "prerequisites": [],
+        "leads_to": ["fakie_ollie", "nollie", "switch_ollie", "fs_180", "bs_180", "pop_shove_it", "frontside_shove_it", "kickflip", "heelflip"],
+        "related_stances": ["fakie_ollie", "nollie", "switch_ollie"],
+        "component_siblings": []
+      },
+      "category": "basics",
+      "sub_category": "ollie_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.5, "switch": 1.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_ollie",
+      "canonical_name": "Fakie Ollie",
+      "aliases": [],
+      "stance": "fakie",
+      "base_trick_id": "ollie",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 1.0, "scale": "1-10", "notes": "rolling fakie pop; often easier than regular ollie"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["fakie_fs_180", "fakie_bs_180", "fakie_pop_shove_it", "fakie_frontside_shove_it", "fakie_kickflip", "fakie_heelflip"],
+        "related_stances": ["ollie", "nollie", "switch_ollie"],
+        "component_siblings": []
+      },
+      "category": "basics",
+      "sub_category": "ollie_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.5, "switch": 1.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie",
+      "canonical_name": "Nollie",
+      "aliases": ["nollie ollie"],
+      "stance": "nollie",
+      "base_trick_id": "ollie",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.0, "scale": "1-10", "notes": "pop off nose; requires independent nose pop technique"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["nollie_fs_180", "nollie_bs_180", "nollie_pop_shove_it", "nollie_frontside_shove_it", "nollie_kickflip", "nollie_heelflip"],
+        "related_stances": ["ollie", "fakie_ollie", "switch_ollie"],
+        "component_siblings": []
+      },
+      "category": "basics",
+      "sub_category": "ollie_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.5, "switch": 1.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_ollie",
+      "canonical_name": "Switch Ollie",
+      "aliases": ["sw ollie"],
+      "stance": "switch",
+      "base_trick_id": "ollie",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.5, "scale": "1-10", "notes": "ollie in opposite stance"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["switch_fs_180", "switch_bs_180", "switch_pop_shove_it", "switch_frontside_shove_it", "switch_kickflip", "switch_heelflip"],
+        "related_stances": ["ollie", "fakie_ollie", "nollie"],
+        "component_siblings": []
+      },
+      "category": "basics",
+      "sub_category": "ollie_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.5, "switch": 1.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fs_180",
+      "canonical_name": "Frontside 180",
+      "aliases": ["fs 180 ollie", "frontside 180 ollie"],
+      "stance": "regular",
+      "base_trick_id": "fs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.0, "scale": "1-10", "notes": "ollie with 180 frontside body rotation"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["fs_360", "fakie_bs_180", "backside_big_spin"],
+        "related_stances": ["fakie_fs_180", "nollie_fs_180", "switch_fs_180"],
+        "component_siblings": ["bs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "bs_180",
+      "canonical_name": "Backside 180",
+      "aliases": ["bs 180 ollie", "backside 180 ollie"],
+      "stance": "regular",
+      "base_trick_id": "bs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.0, "scale": "1-10", "notes": "ollie with 180 backside body rotation"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["bs_360", "fakie_fs_180", "frontside_big_spin"],
+        "related_stances": ["fakie_bs_180", "nollie_bs_180", "switch_bs_180"],
+        "component_siblings": ["fs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_fs_180",
+      "canonical_name": "Fakie Frontside 180",
+      "aliases": ["half cab"],
+      "stance": "fakie",
+      "base_trick_id": "fs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.5, "scale": "1-10", "notes": "classic half cab; very common trick"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie"],
+        "leads_to": ["fakie_fs_360", "fakie_backside_big_spin", "half_cab_kickflip"],
+        "related_stances": ["fs_180", "nollie_fs_180", "switch_fs_180"],
+        "component_siblings": ["fakie_bs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_bs_180",
+      "canonical_name": "Fakie Backside 180",
+      "aliases": [],
+      "stance": "fakie",
+      "base_trick_id": "bs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.0, "scale": "1-10", "notes": "natural fakie body rotation"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie"],
+        "leads_to": ["fakie_bs_360", "fakie_frontside_big_spin"],
+        "related_stances": ["bs_180", "nollie_bs_180", "switch_bs_180"],
+        "component_siblings": ["fakie_fs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_fs_180",
+      "canonical_name": "Nollie Frontside 180",
+      "aliases": ["nollie fs 180"],
+      "stance": "nollie",
+      "base_trick_id": "fs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "nollie pop with frontside 180"},
+      "relationships": {
+        "prerequisites": ["nollie"],
+        "leads_to": ["nollie_fs_360", "nollie_backside_big_spin"],
+        "related_stances": ["fs_180", "fakie_fs_180", "switch_fs_180"],
+        "component_siblings": ["nollie_bs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_bs_180",
+      "canonical_name": "Nollie Backside 180",
+      "aliases": ["nollie bs 180"],
+      "stance": "nollie",
+      "base_trick_id": "bs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "nollie pop with backside 180"},
+      "relationships": {
+        "prerequisites": ["nollie"],
+        "leads_to": ["nollie_bs_360", "nollie_frontside_big_spin"],
+        "related_stances": ["bs_180", "fakie_bs_180", "switch_bs_180"],
+        "component_siblings": ["nollie_fs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_fs_180",
+      "canonical_name": "Switch Frontside 180",
+      "aliases": ["sw fs 180"],
+      "stance": "switch",
+      "base_trick_id": "fs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "switch pop with frontside 180"},
+      "relationships": {
+        "prerequisites": ["switch_ollie"],
+        "leads_to": ["switch_fs_360", "switch_backside_big_spin"],
+        "related_stances": ["fs_180", "fakie_fs_180", "nollie_fs_180"],
+        "component_siblings": ["switch_bs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_bs_180",
+      "canonical_name": "Switch Backside 180",
+      "aliases": ["sw bs 180"],
+      "stance": "switch",
+      "base_trick_id": "bs_180",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "switch pop with backside 180"},
+      "relationships": {
+        "prerequisites": ["switch_ollie"],
+        "leads_to": ["switch_bs_360", "switch_frontside_big_spin"],
+        "related_stances": ["bs_180", "fakie_bs_180", "nollie_bs_180"],
+        "component_siblings": ["switch_fs_180"]
+      },
+      "category": "body_rotation",
+      "sub_category": "180_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fs_360",
+      "canonical_name": "Frontside 360",
+      "aliases": ["fs 360 ollie"],
+      "stance": "regular",
+      "base_trick_id": "fs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "full frontside body 360"},
+      "relationships": {
+        "prerequisites": ["fs_180"],
+        "leads_to": ["fakie_bs_360"],
+        "related_stances": ["fakie_fs_360", "nollie_fs_360", "switch_fs_360"],
+        "component_siblings": ["bs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 2.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "bs_360",
+      "canonical_name": "Backside 360",
+      "aliases": ["bs 360 ollie"],
+      "stance": "regular",
+      "base_trick_id": "bs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "full backside body 360"},
+      "relationships": {
+        "prerequisites": ["bs_180"],
+        "leads_to": ["fakie_fs_360"],
+        "related_stances": ["fakie_bs_360", "nollie_bs_360", "switch_bs_360"],
+        "component_siblings": ["fs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_fs_360",
+      "canonical_name": "Fakie Frontside 360",
+      "aliases": ["cab"],
+      "stance": "fakie",
+      "base_trick_id": "fs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "caballerial; full frontside 360 from fakie"},
+      "relationships": {
+        "prerequisites": ["fakie_fs_180"],
+        "leads_to": [],
+        "related_stances": ["fs_360", "nollie_fs_360", "switch_fs_360"],
+        "component_siblings": ["fakie_bs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 2.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_bs_360",
+      "canonical_name": "Fakie Backside 360",
+      "aliases": [],
+      "stance": "fakie",
+      "base_trick_id": "bs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "full backside 360 from fakie"},
+      "relationships": {
+        "prerequisites": ["fakie_bs_180"],
+        "leads_to": [],
+        "related_stances": ["bs_360", "nollie_bs_360", "switch_bs_360"],
+        "component_siblings": ["fakie_fs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_fs_360",
+      "canonical_name": "Nollie Frontside 360",
+      "aliases": ["nollie fs 360"],
+      "stance": "nollie",
+      "base_trick_id": "fs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "frontside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "rare; nollie pop with full frontside 360"},
+      "relationships": {
+        "prerequisites": ["nollie_fs_180"],
+        "leads_to": [],
+        "related_stances": ["fs_360", "fakie_fs_360", "switch_fs_360"],
+        "component_siblings": ["nollie_bs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 2.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_bs_360",
+      "canonical_name": "Nollie Backside 360",
+      "aliases": ["nollie bs 360"],
+      "stance": "nollie",
+      "base_trick_id": "bs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "backside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "nollie pop with full backside 360"},
+      "relationships": {
+        "prerequisites": ["nollie_bs_180"],
+        "leads_to": [],
+        "related_stances": ["bs_360", "fakie_bs_360", "switch_bs_360"],
+        "component_siblings": ["nollie_fs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_fs_360",
+      "canonical_name": "Switch Frontside 360",
+      "aliases": ["sw fs 360"],
+      "stance": "switch",
+      "base_trick_id": "fs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "switch pop with full frontside 360"},
+      "relationships": {
+        "prerequisites": ["switch_fs_180"],
+        "leads_to": [],
+        "related_stances": ["fs_360", "fakie_fs_360", "nollie_fs_360"],
+        "component_siblings": ["switch_bs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 2.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_bs_360",
+      "canonical_name": "Switch Backside 360",
+      "aliases": ["sw bs 360"],
+      "stance": "switch",
+      "base_trick_id": "bs_360",
+      "components": {"flip_type": "none", "scoop_direction": "none", "body_rotation_deg": 360, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "switch pop with full backside 360"},
+      "relationships": {
+        "prerequisites": ["switch_bs_180"],
+        "leads_to": [],
+        "related_stances": ["bs_360", "fakie_bs_360", "nollie_bs_360"],
+        "component_siblings": ["switch_fs_360"]
+      },
+      "category": "body_rotation",
+      "sub_category": "360_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "pop_shove_it",
+      "canonical_name": "Pop Shove-It",
+      "aliases": ["bs shove-it", "pop shuv-it", "shove-it"],
+      "stance": "regular",
+      "base_trick_id": "pop_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 1.5, "scale": "1-10", "notes": "board backside 180 with no body rotation; beginner trick"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["360_shove_it", "varial_kickflip", "inward_heel", "fakie_pop_shove_it", "nollie_pop_shove_it", "switch_pop_shove_it"],
+        "related_stances": ["fakie_pop_shove_it", "nollie_pop_shove_it", "switch_pop_shove_it"],
+        "component_siblings": ["frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "frontside_shove_it",
+      "canonical_name": "Frontside Shove-It",
+      "aliases": ["fs shove-it", "fs shuv-it"],
+      "stance": "regular",
+      "base_trick_id": "frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.0, "scale": "1-10", "notes": "board frontside 180 with no body rotation"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["360_frontside_shove_it", "hardflip", "varial_heelflip", "fakie_frontside_shove_it", "nollie_frontside_shove_it", "switch_frontside_shove_it"],
+        "related_stances": ["fakie_frontside_shove_it", "nollie_frontside_shove_it", "switch_frontside_shove_it"],
+        "component_siblings": ["pop_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_pop_shove_it",
+      "canonical_name": "Fakie Pop Shove-It",
+      "aliases": ["fakie shove-it", "fakie shuv-it"],
+      "stance": "fakie",
+      "base_trick_id": "pop_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 1.5, "scale": "1-10", "notes": "fakie backside board 180"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie"],
+        "leads_to": ["fakie_360_shove_it", "fakie_varial_kickflip", "fakie_inward_heel"],
+        "related_stances": ["pop_shove_it", "nollie_pop_shove_it", "switch_pop_shove_it"],
+        "component_siblings": ["fakie_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_frontside_shove_it",
+      "canonical_name": "Fakie Frontside Shove-It",
+      "aliases": ["fakie fs shove-it"],
+      "stance": "fakie",
+      "base_trick_id": "frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.0, "scale": "1-10", "notes": "fakie frontside board 180"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie"],
+        "leads_to": ["fakie_360_frontside_shove_it", "fakie_hardflip", "fakie_varial_heelflip"],
+        "related_stances": ["frontside_shove_it", "nollie_frontside_shove_it", "switch_frontside_shove_it"],
+        "component_siblings": ["fakie_pop_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_pop_shove_it",
+      "canonical_name": "Nollie Pop Shove-It",
+      "aliases": ["nollie shove-it", "nollie shuv-it"],
+      "stance": "nollie",
+      "base_trick_id": "pop_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 2.5, "scale": "1-10", "notes": "nollie pop with backside board 180"},
+      "relationships": {
+        "prerequisites": ["nollie"],
+        "leads_to": ["nollie_360_shove_it", "nollie_varial_kickflip", "nollie_inward_heel"],
+        "related_stances": ["pop_shove_it", "fakie_pop_shove_it", "switch_pop_shove_it"],
+        "component_siblings": ["nollie_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_frontside_shove_it",
+      "canonical_name": "Nollie Frontside Shove-It",
+      "aliases": ["nollie fs shove-it"],
+      "stance": "nollie",
+      "base_trick_id": "frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.0, "scale": "1-10", "notes": "nollie pop with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["nollie"],
+        "leads_to": ["nollie_360_frontside_shove_it", "nollie_hardflip", "nollie_varial_heelflip"],
+        "related_stances": ["frontside_shove_it", "fakie_frontside_shove_it", "switch_frontside_shove_it"],
+        "component_siblings": ["nollie_pop_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_pop_shove_it",
+      "canonical_name": "Switch Pop Shove-It",
+      "aliases": ["sw shove-it", "sw shuv-it"],
+      "stance": "switch",
+      "base_trick_id": "pop_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.0, "scale": "1-10", "notes": "switch pop with backside board 180"},
+      "relationships": {
+        "prerequisites": ["switch_ollie"],
+        "leads_to": ["switch_360_shove_it", "switch_varial_kickflip", "switch_inward_heel"],
+        "related_stances": ["pop_shove_it", "fakie_pop_shove_it", "nollie_pop_shove_it"],
+        "component_siblings": ["switch_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_frontside_shove_it",
+      "canonical_name": "Switch Frontside Shove-It",
+      "aliases": ["sw fs shove-it"],
+      "stance": "switch",
+      "base_trick_id": "frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "switch pop with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["switch_ollie"],
+        "leads_to": ["switch_360_frontside_shove_it", "switch_hardflip", "switch_varial_heelflip"],
+        "related_stances": ["frontside_shove_it", "fakie_frontside_shove_it", "nollie_frontside_shove_it"],
+        "component_siblings": ["switch_pop_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "shove_it_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_shove_it",
+      "canonical_name": "360 Shove-It",
+      "aliases": ["360 shuv-it", "bs 360 shove-it"],
+      "stance": "regular",
+      "base_trick_id": "360_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.0, "scale": "1-10", "notes": "board backside 360 with no body rotation"},
+      "relationships": {
+        "prerequisites": ["pop_shove_it"],
+        "leads_to": ["360_kickflip", "backside_big_spin", "fakie_360_shove_it", "nollie_360_shove_it", "switch_360_shove_it"],
+        "related_stances": ["fakie_360_shove_it", "nollie_360_shove_it", "switch_360_shove_it"],
+        "component_siblings": ["360_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_frontside_shove_it",
+      "canonical_name": "360 Frontside Shove-It",
+      "aliases": ["fs 360 shove-it", "fs 360 shuv-it"],
+      "stance": "regular",
+      "base_trick_id": "360_frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "board frontside 360 with no body rotation"},
+      "relationships": {
+        "prerequisites": ["frontside_shove_it"],
+        "leads_to": ["360_heelflip", "frontside_big_spin", "fakie_360_frontside_shove_it", "nollie_360_frontside_shove_it", "switch_360_frontside_shove_it"],
+        "related_stances": ["fakie_360_frontside_shove_it", "nollie_360_frontside_shove_it", "switch_360_frontside_shove_it"],
+        "component_siblings": ["360_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_shove_it",
+      "canonical_name": "Fakie 360 Shove-It",
+      "aliases": ["fakie 360 shuv"],
+      "stance": "fakie",
+      "base_trick_id": "360_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.0, "scale": "1-10", "notes": "fakie board backside 360"},
+      "relationships": {
+        "prerequisites": ["fakie_pop_shove_it"],
+        "leads_to": ["fakie_360_kickflip", "fakie_backside_big_spin"],
+        "related_stances": ["360_shove_it", "nollie_360_shove_it", "switch_360_shove_it"],
+        "component_siblings": ["fakie_360_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_frontside_shove_it",
+      "canonical_name": "Fakie 360 Frontside Shove-It",
+      "aliases": ["fakie fs 360 shuv"],
+      "stance": "fakie",
+      "base_trick_id": "360_frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "fakie board frontside 360"},
+      "relationships": {
+        "prerequisites": ["fakie_frontside_shove_it"],
+        "leads_to": ["fakie_360_heelflip", "fakie_frontside_big_spin"],
+        "related_stances": ["360_frontside_shove_it", "nollie_360_frontside_shove_it", "switch_360_frontside_shove_it"],
+        "component_siblings": ["fakie_360_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_shove_it",
+      "canonical_name": "Nollie 360 Shove-It",
+      "aliases": ["nollie 360 shuv"],
+      "stance": "nollie",
+      "base_trick_id": "360_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "nollie board backside 360"},
+      "relationships": {
+        "prerequisites": ["nollie_pop_shove_it"],
+        "leads_to": ["nollie_360_kickflip", "nollie_backside_big_spin"],
+        "related_stances": ["360_shove_it", "fakie_360_shove_it", "switch_360_shove_it"],
+        "component_siblings": ["nollie_360_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_frontside_shove_it",
+      "canonical_name": "Nollie 360 Frontside Shove-It",
+      "aliases": ["nollie fs 360 shuv"],
+      "stance": "nollie",
+      "base_trick_id": "360_frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "nollie board frontside 360"},
+      "relationships": {
+        "prerequisites": ["nollie_frontside_shove_it"],
+        "leads_to": ["nollie_360_heelflip", "nollie_frontside_big_spin"],
+        "related_stances": ["360_frontside_shove_it", "fakie_360_frontside_shove_it", "switch_360_frontside_shove_it"],
+        "component_siblings": ["nollie_360_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_360_shove_it",
+      "canonical_name": "Switch 360 Shove-It",
+      "aliases": ["sw 360 shuv"],
+      "stance": "switch",
+      "base_trick_id": "360_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "switch board backside 360"},
+      "relationships": {
+        "prerequisites": ["switch_pop_shove_it"],
+        "leads_to": ["switch_360_kickflip", "switch_backside_big_spin"],
+        "related_stances": ["360_shove_it", "fakie_360_shove_it", "nollie_360_shove_it"],
+        "component_siblings": ["switch_360_frontside_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_360_frontside_shove_it",
+      "canonical_name": "Switch 360 Frontside Shove-It",
+      "aliases": ["sw fs 360 shuv"],
+      "stance": "switch",
+      "base_trick_id": "360_frontside_shove_it",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "switch board frontside 360"},
+      "relationships": {
+        "prerequisites": ["switch_frontside_shove_it"],
+        "leads_to": ["switch_360_heelflip", "switch_frontside_big_spin"],
+        "related_stances": ["360_frontside_shove_it", "fakie_360_frontside_shove_it", "nollie_360_frontside_shove_it"],
+        "component_siblings": ["switch_360_shove_it"]
+      },
+      "category": "shove_trick",
+      "sub_category": "360_shove_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "kickflip",
+      "canonical_name": "Kickflip",
+      "aliases": ["kf", "k-flip", "magic flip"],
+      "stance": "regular",
+      "base_trick_id": "kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 3.5, "scale": "1-10", "notes": "fundamental flip trick; expected of all street skaters"},
+      "relationships": {
+        "prerequisites": ["ollie", "pop_shove_it"],
+        "leads_to": ["varial_kickflip", "hardflip", "360_kickflip", "double_kickflip", "late_kickflip", "fakie_kickflip", "nollie_kickflip", "switch_kickflip"],
+        "related_stances": ["fakie_kickflip", "nollie_kickflip", "switch_kickflip"],
+        "component_siblings": ["heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_kickflip",
+      "canonical_name": "Fakie Kickflip",
+      "aliases": ["fakie kf"],
+      "stance": "fakie",
+      "base_trick_id": "kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "kickflip from fakie stance"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie", "kickflip"],
+        "leads_to": ["fakie_varial_kickflip", "fakie_hardflip", "fakie_360_kickflip", "fakie_double_kickflip", "fakie_late_kickflip"],
+        "related_stances": ["kickflip", "nollie_kickflip", "switch_kickflip"],
+        "component_siblings": ["fakie_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_kickflip",
+      "canonical_name": "Nollie Kickflip",
+      "aliases": ["nollie kf"],
+      "stance": "nollie",
+      "base_trick_id": "kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "kickflip with nollie pop"},
+      "relationships": {
+        "prerequisites": ["nollie", "kickflip"],
+        "leads_to": ["nollie_varial_kickflip", "nollie_hardflip", "nollie_360_kickflip"],
+        "related_stances": ["kickflip", "fakie_kickflip", "switch_kickflip"],
+        "component_siblings": ["nollie_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_kickflip",
+      "canonical_name": "Switch Kickflip",
+      "aliases": ["sw kickflip", "sw kf"],
+      "stance": "switch",
+      "base_trick_id": "kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "kickflip in switch stance"},
+      "relationships": {
+        "prerequisites": ["switch_ollie", "kickflip"],
+        "leads_to": ["switch_varial_kickflip", "switch_hardflip", "switch_360_kickflip"],
+        "related_stances": ["kickflip", "fakie_kickflip", "nollie_kickflip"],
+        "component_siblings": ["switch_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "varial_kickflip",
+      "canonical_name": "Varial Kickflip",
+      "aliases": ["varial flip", "bs varial kickflip"],
+      "stance": "regular",
+      "base_trick_id": "varial_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "kickflip combined with backside board 180"},
+      "relationships": {
+        "prerequisites": ["kickflip", "pop_shove_it"],
+        "leads_to": ["fakie_varial_kickflip", "nollie_varial_kickflip", "switch_varial_kickflip"],
+        "related_stances": ["fakie_varial_kickflip", "nollie_varial_kickflip", "switch_varial_kickflip"],
+        "component_siblings": ["varial_heelflip", "hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_varial_kickflip",
+      "canonical_name": "Fakie Varial Kickflip",
+      "aliases": ["fakie varial flip"],
+      "stance": "fakie",
+      "base_trick_id": "varial_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "fakie kickflip with backside board 180"},
+      "relationships": {
+        "prerequisites": ["fakie_kickflip", "fakie_pop_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_kickflip", "nollie_varial_kickflip", "switch_varial_kickflip"],
+        "component_siblings": ["fakie_varial_heelflip", "fakie_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_varial_kickflip",
+      "canonical_name": "Nollie Varial Kickflip",
+      "aliases": ["nollie varial flip"],
+      "stance": "nollie",
+      "base_trick_id": "varial_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "nollie kickflip with backside board 180"},
+      "relationships": {
+        "prerequisites": ["nollie_kickflip", "nollie_pop_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_kickflip", "fakie_varial_kickflip", "switch_varial_kickflip"],
+        "component_siblings": ["nollie_varial_heelflip", "nollie_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_varial_kickflip",
+      "canonical_name": "Switch Varial Kickflip",
+      "aliases": ["sw varial flip"],
+      "stance": "switch",
+      "base_trick_id": "varial_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "switch kickflip with backside board 180"},
+      "relationships": {
+        "prerequisites": ["switch_kickflip", "switch_pop_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_kickflip", "fakie_varial_kickflip", "nollie_varial_kickflip"],
+        "component_siblings": ["switch_varial_heelflip", "switch_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "hardflip",
+      "canonical_name": "Hardflip",
+      "aliases": ["hard flip", "fs varial kickflip"],
+      "stance": "regular",
+      "base_trick_id": "hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "kickflip combined with frontside board 180; components fight each other"},
+      "relationships": {
+        "prerequisites": ["kickflip", "frontside_shove_it"],
+        "leads_to": ["360_hardflip", "fakie_hardflip", "nollie_hardflip", "switch_hardflip"],
+        "related_stances": ["fakie_hardflip", "nollie_hardflip", "switch_hardflip"],
+        "component_siblings": ["varial_kickflip", "inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "hardflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_hardflip",
+      "canonical_name": "Fakie Hardflip",
+      "aliases": ["fakie hard"],
+      "stance": "fakie",
+      "base_trick_id": "hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "fakie hardflip; many find comparable difficulty to regular"},
+      "relationships": {
+        "prerequisites": ["fakie_kickflip", "fakie_frontside_shove_it"],
+        "leads_to": ["fakie_360_hardflip"],
+        "related_stances": ["hardflip", "nollie_hardflip", "switch_hardflip"],
+        "component_siblings": ["fakie_varial_kickflip", "fakie_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "hardflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "many find fakie hardflip as challenging as regular due to component conflict"
+    },
+    {
+      "trick_id": "nollie_hardflip",
+      "canonical_name": "Nollie Hardflip",
+      "aliases": ["nollie hard"],
+      "stance": "nollie",
+      "base_trick_id": "hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "nollie hardflip; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_kickflip", "nollie_frontside_shove_it"],
+        "leads_to": ["nollie_360_hardflip"],
+        "related_stances": ["hardflip", "fakie_hardflip", "switch_hardflip"],
+        "component_siblings": ["nollie_varial_kickflip", "nollie_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "hardflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_hardflip",
+      "canonical_name": "Switch Hardflip",
+      "aliases": ["sw hardflip", "sw hard"],
+      "stance": "switch",
+      "base_trick_id": "hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "switch hardflip; expert level"},
+      "relationships": {
+        "prerequisites": ["switch_kickflip", "switch_frontside_shove_it"],
+        "leads_to": ["switch_360_hardflip"],
+        "related_stances": ["hardflip", "fakie_hardflip", "nollie_hardflip"],
+        "component_siblings": ["switch_varial_kickflip", "switch_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "hardflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_kickflip",
+      "canonical_name": "360 Kickflip",
+      "aliases": ["tre flip", "3 flip", "360 flip"],
+      "stance": "regular",
+      "base_trick_id": "360_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "kickflip with backside 360 board rotation; iconic street trick"},
+      "relationships": {
+        "prerequisites": ["kickflip", "360_shove_it"],
+        "leads_to": ["360_hardflip", "fakie_360_kickflip", "nollie_360_kickflip", "switch_360_kickflip"],
+        "related_stances": ["fakie_360_kickflip", "nollie_360_kickflip", "switch_360_kickflip"],
+        "component_siblings": ["360_heelflip", "360_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_kickflip",
+      "canonical_name": "Fakie 360 Kickflip",
+      "aliases": ["fakie tre flip", "fakie 3 flip"],
+      "stance": "fakie",
+      "base_trick_id": "360_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "fakie tre flip; similar difficulty to regular"},
+      "relationships": {
+        "prerequisites": ["fakie_kickflip", "fakie_360_shove_it"],
+        "leads_to": ["fakie_360_hardflip"],
+        "related_stances": ["360_kickflip", "nollie_360_kickflip", "switch_360_kickflip"],
+        "component_siblings": ["fakie_360_heelflip", "fakie_360_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_kickflip",
+      "canonical_name": "Nollie 360 Kickflip",
+      "aliases": ["nollie tre flip", "nollie 3 flip"],
+      "stance": "nollie",
+      "base_trick_id": "360_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "nollie tre flip; advanced"},
+      "relationships": {
+        "prerequisites": ["nollie_kickflip", "nollie_360_shove_it"],
+        "leads_to": ["nollie_360_hardflip"],
+        "related_stances": ["360_kickflip", "fakie_360_kickflip", "switch_360_kickflip"],
+        "component_siblings": ["nollie_360_heelflip", "nollie_360_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_360_kickflip",
+      "canonical_name": "Switch 360 Kickflip",
+      "aliases": ["switch tre flip", "sw tre flip", "sw 3 flip"],
+      "stance": "switch",
+      "base_trick_id": "360_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "switch tre flip; expert level"},
+      "relationships": {
+        "prerequisites": ["switch_kickflip", "switch_360_shove_it"],
+        "leads_to": ["switch_360_hardflip"],
+        "related_stances": ["360_kickflip", "fakie_360_kickflip", "nollie_360_kickflip"],
+        "component_siblings": ["switch_360_heelflip", "switch_360_hardflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_hardflip",
+      "canonical_name": "360 Hardflip",
+      "aliases": ["360 hard", "fs 360 kickflip"],
+      "stance": "regular",
+      "base_trick_id": "360_hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "kickflip with frontside 360 board rotation; very technical"},
+      "relationships": {
+        "prerequisites": ["hardflip", "360_kickflip"],
+        "leads_to": ["fakie_360_hardflip", "nollie_360_hardflip", "switch_360_hardflip"],
+        "related_stances": ["fakie_360_hardflip", "nollie_360_hardflip", "switch_360_hardflip"],
+        "component_siblings": ["360_kickflip", "360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_hardflip",
+      "canonical_name": "Fakie 360 Hardflip",
+      "aliases": ["fakie 360 hard"],
+      "stance": "fakie",
+      "base_trick_id": "360_hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "fakie 360 hardflip; expert level"},
+      "relationships": {
+        "prerequisites": ["fakie_hardflip", "fakie_360_kickflip"],
+        "leads_to": [],
+        "related_stances": ["360_hardflip", "nollie_360_hardflip", "switch_360_hardflip"],
+        "component_siblings": ["fakie_360_kickflip", "fakie_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_hardflip",
+      "canonical_name": "Nollie 360 Hardflip",
+      "aliases": ["nollie 360 hard"],
+      "stance": "nollie",
+      "base_trick_id": "360_hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.5, "scale": "1-10", "notes": "elite level; rarely attempted"},
+      "relationships": {
+        "prerequisites": ["nollie_hardflip", "nollie_360_kickflip"],
+        "leads_to": [],
+        "related_stances": ["360_hardflip", "fakie_360_hardflip", "switch_360_hardflip"],
+        "component_siblings": ["nollie_360_kickflip", "nollie_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "rarely attempted in competition"
+    },
+    {
+      "trick_id": "switch_360_hardflip",
+      "canonical_name": "Switch 360 Hardflip",
+      "aliases": ["sw 360 hard"],
+      "stance": "switch",
+      "base_trick_id": "360_hardflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.5, "scale": "1-10", "notes": "elite level; extremely rare"},
+      "relationships": {
+        "prerequisites": ["switch_hardflip", "switch_360_kickflip"],
+        "leads_to": [],
+        "related_stances": ["360_hardflip", "fakie_360_hardflip", "nollie_360_hardflip"],
+        "component_siblings": ["switch_360_kickflip", "switch_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": -0.5, "nollie": 1.0, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "elite-level, rarely landed in Game of Skate"
+    },
+    {
+      "trick_id": "double_kickflip",
+      "canonical_name": "Double Kickflip",
+      "aliases": ["double kf", "dbl kickflip"],
+      "stance": "regular",
+      "base_trick_id": "double_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "board flips twice; requires significant pop height"},
+      "relationships": {
+        "prerequisites": ["kickflip"],
+        "leads_to": ["fakie_double_kickflip", "nollie_double_kickflip", "switch_double_kickflip"],
+        "related_stances": ["fakie_double_kickflip", "nollie_double_kickflip", "switch_double_kickflip"],
+        "component_siblings": ["double_heelflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_double_kickflip",
+      "canonical_name": "Fakie Double Kickflip",
+      "aliases": ["fakie dbl kf"],
+      "stance": "fakie",
+      "base_trick_id": "double_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "double kickflip from fakie"},
+      "relationships": {
+        "prerequisites": ["fakie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["double_kickflip", "nollie_double_kickflip", "switch_double_kickflip"],
+        "component_siblings": ["fakie_double_heelflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_double_kickflip",
+      "canonical_name": "Nollie Double Kickflip",
+      "aliases": ["nollie dbl kf"],
+      "stance": "nollie",
+      "base_trick_id": "double_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "double kickflip from nollie; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["double_kickflip", "fakie_double_kickflip", "switch_double_kickflip"],
+        "component_siblings": ["nollie_double_heelflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_double_kickflip",
+      "canonical_name": "Switch Double Kickflip",
+      "aliases": ["sw dbl kf"],
+      "stance": "switch",
+      "base_trick_id": "double_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "double kickflip in switch stance; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_kickflip"],
+        "leads_to": [],
+        "related_stances": ["double_kickflip", "fakie_double_kickflip", "nollie_double_kickflip"],
+        "component_siblings": ["switch_double_heelflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "late_kickflip",
+      "canonical_name": "Late Kickflip",
+      "aliases": ["late kf"],
+      "stance": "regular",
+      "base_trick_id": "late_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "flip initiated after peak of ollie; stylish tech trick"},
+      "relationships": {
+        "prerequisites": ["kickflip"],
+        "leads_to": ["fakie_late_kickflip", "nollie_late_kickflip", "switch_late_kickflip"],
+        "related_stances": ["fakie_late_kickflip", "nollie_late_kickflip", "switch_late_kickflip"],
+        "component_siblings": ["late_heelflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_late_kickflip",
+      "canonical_name": "Fakie Late Kickflip",
+      "aliases": ["fakie late kf"],
+      "stance": "fakie",
+      "base_trick_id": "late_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "fakie late kickflip"},
+      "relationships": {
+        "prerequisites": ["fakie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["late_kickflip", "nollie_late_kickflip", "switch_late_kickflip"],
+        "component_siblings": ["fakie_late_heelflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_late_kickflip",
+      "canonical_name": "Nollie Late Kickflip",
+      "aliases": ["nollie late kf"],
+      "stance": "nollie",
+      "base_trick_id": "late_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "nollie late kickflip; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["late_kickflip", "fakie_late_kickflip", "switch_late_kickflip"],
+        "component_siblings": ["nollie_late_heelflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_late_kickflip",
+      "canonical_name": "Switch Late Kickflip",
+      "aliases": ["sw late kf"],
+      "stance": "switch",
+      "base_trick_id": "late_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "switch late kickflip; expert level"},
+      "relationships": {
+        "prerequisites": ["switch_kickflip"],
+        "leads_to": [],
+        "related_stances": ["late_kickflip", "fakie_late_kickflip", "nollie_late_kickflip"],
+        "component_siblings": ["switch_late_heelflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "heelflip",
+      "canonical_name": "Heelflip",
+      "aliases": ["heel flip", "hf"],
+      "stance": "regular",
+      "base_trick_id": "heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.0, "scale": "1-10", "notes": "fundamental heel flip; slightly harder than kickflip for most"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["varial_heelflip", "inward_heel", "360_heelflip", "double_heelflip", "late_heelflip", "fakie_heelflip", "nollie_heelflip", "switch_heelflip"],
+        "related_stances": ["fakie_heelflip", "nollie_heelflip", "switch_heelflip"],
+        "component_siblings": ["kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_heelflip",
+      "canonical_name": "Fakie Heelflip",
+      "aliases": ["fakie hf"],
+      "stance": "fakie",
+      "base_trick_id": "heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "heelflip from fakie stance"},
+      "relationships": {
+        "prerequisites": ["fakie_ollie", "heelflip"],
+        "leads_to": ["fakie_varial_heelflip", "fakie_inward_heel", "fakie_360_heelflip"],
+        "related_stances": ["heelflip", "nollie_heelflip", "switch_heelflip"],
+        "component_siblings": ["fakie_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_heelflip",
+      "canonical_name": "Nollie Heelflip",
+      "aliases": ["nollie hf"],
+      "stance": "nollie",
+      "base_trick_id": "heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "heelflip with nollie pop"},
+      "relationships": {
+        "prerequisites": ["nollie", "heelflip"],
+        "leads_to": ["nollie_varial_heelflip", "nollie_inward_heel", "nollie_360_heelflip"],
+        "related_stances": ["heelflip", "fakie_heelflip", "switch_heelflip"],
+        "component_siblings": ["nollie_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_heelflip",
+      "canonical_name": "Switch Heelflip",
+      "aliases": ["sw heelflip", "sw hf"],
+      "stance": "switch",
+      "base_trick_id": "heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "heelflip in switch stance"},
+      "relationships": {
+        "prerequisites": ["switch_ollie", "heelflip"],
+        "leads_to": ["switch_varial_heelflip", "switch_inward_heel", "switch_360_heelflip"],
+        "related_stances": ["heelflip", "fakie_heelflip", "nollie_heelflip"],
+        "component_siblings": ["switch_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "varial_heelflip",
+      "canonical_name": "Varial Heelflip",
+      "aliases": ["varial heel", "fs varial heelflip"],
+      "stance": "regular",
+      "base_trick_id": "varial_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "heelflip combined with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["heelflip", "frontside_shove_it"],
+        "leads_to": ["fakie_varial_heelflip", "nollie_varial_heelflip", "switch_varial_heelflip"],
+        "related_stances": ["fakie_varial_heelflip", "nollie_varial_heelflip", "switch_varial_heelflip"],
+        "component_siblings": ["varial_kickflip", "inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_varial_heelflip",
+      "canonical_name": "Fakie Varial Heelflip",
+      "aliases": ["fakie varial heel"],
+      "stance": "fakie",
+      "base_trick_id": "varial_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "fakie heelflip with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["fakie_heelflip", "fakie_frontside_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_heelflip", "nollie_varial_heelflip", "switch_varial_heelflip"],
+        "component_siblings": ["fakie_varial_kickflip", "fakie_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_varial_heelflip",
+      "canonical_name": "Nollie Varial Heelflip",
+      "aliases": ["nollie varial heel"],
+      "stance": "nollie",
+      "base_trick_id": "varial_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "nollie heelflip with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["nollie_heelflip", "nollie_frontside_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_heelflip", "fakie_varial_heelflip", "switch_varial_heelflip"],
+        "component_siblings": ["nollie_varial_kickflip", "nollie_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_varial_heelflip",
+      "canonical_name": "Switch Varial Heelflip",
+      "aliases": ["sw varial heel"],
+      "stance": "switch",
+      "base_trick_id": "varial_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "switch heelflip with frontside board 180"},
+      "relationships": {
+        "prerequisites": ["switch_heelflip", "switch_frontside_shove_it"],
+        "leads_to": [],
+        "related_stances": ["varial_heelflip", "fakie_varial_heelflip", "nollie_varial_heelflip"],
+        "component_siblings": ["switch_varial_kickflip", "switch_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "varial_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.5, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "inward_heel",
+      "canonical_name": "Inward Heel",
+      "aliases": ["inward heelflip", "bs varial heelflip"],
+      "stance": "regular",
+      "base_trick_id": "inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "heelflip combined with backside board 180; components fight each other"},
+      "relationships": {
+        "prerequisites": ["heelflip", "pop_shove_it"],
+        "leads_to": ["360_inward_heel", "fakie_inward_heel", "nollie_inward_heel", "switch_inward_heel"],
+        "related_stances": ["fakie_inward_heel", "nollie_inward_heel", "switch_inward_heel"],
+        "component_siblings": ["hardflip", "varial_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "inward_heel_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_inward_heel",
+      "canonical_name": "Fakie Inward Heel",
+      "aliases": ["fakie inward heelflip"],
+      "stance": "fakie",
+      "base_trick_id": "inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "fakie inward heel"},
+      "relationships": {
+        "prerequisites": ["fakie_heelflip", "fakie_pop_shove_it"],
+        "leads_to": ["fakie_360_inward_heel"],
+        "related_stances": ["inward_heel", "nollie_inward_heel", "switch_inward_heel"],
+        "component_siblings": ["fakie_hardflip", "fakie_varial_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "inward_heel_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_inward_heel",
+      "canonical_name": "Nollie Inward Heel",
+      "aliases": ["nollie inward heelflip"],
+      "stance": "nollie",
+      "base_trick_id": "inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "nollie inward heel; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_heelflip", "nollie_pop_shove_it"],
+        "leads_to": ["nollie_360_inward_heel"],
+        "related_stances": ["inward_heel", "fakie_inward_heel", "switch_inward_heel"],
+        "component_siblings": ["nollie_hardflip", "nollie_varial_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "inward_heel_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_inward_heel",
+      "canonical_name": "Switch Inward Heel",
+      "aliases": ["sw inward heel"],
+      "stance": "switch",
+      "base_trick_id": "inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "switch inward heel; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_heelflip", "switch_pop_shove_it"],
+        "leads_to": ["switch_360_inward_heel"],
+        "related_stances": ["inward_heel", "fakie_inward_heel", "nollie_inward_heel"],
+        "component_siblings": ["switch_hardflip", "switch_varial_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "inward_heel_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_heelflip",
+      "canonical_name": "360 Heelflip",
+      "aliases": ["360 heel", "fs 360 heelflip"],
+      "stance": "regular",
+      "base_trick_id": "360_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "heelflip with frontside 360 board rotation"},
+      "relationships": {
+        "prerequisites": ["heelflip", "360_frontside_shove_it"],
+        "leads_to": ["360_inward_heel", "fakie_360_heelflip", "nollie_360_heelflip", "switch_360_heelflip"],
+        "related_stances": ["fakie_360_heelflip", "nollie_360_heelflip", "switch_360_heelflip"],
+        "component_siblings": ["360_kickflip", "360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_heelflip",
+      "canonical_name": "Fakie 360 Heelflip",
+      "aliases": ["fakie 360 heel"],
+      "stance": "fakie",
+      "base_trick_id": "360_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "fakie 360 heelflip"},
+      "relationships": {
+        "prerequisites": ["fakie_heelflip", "fakie_360_frontside_shove_it"],
+        "leads_to": ["fakie_360_inward_heel"],
+        "related_stances": ["360_heelflip", "nollie_360_heelflip", "switch_360_heelflip"],
+        "component_siblings": ["fakie_360_kickflip", "fakie_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_heelflip",
+      "canonical_name": "Nollie 360 Heelflip",
+      "aliases": ["nollie 360 heel"],
+      "stance": "nollie",
+      "base_trick_id": "360_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "nollie 360 heelflip; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_heelflip", "nollie_360_frontside_shove_it"],
+        "leads_to": ["nollie_360_inward_heel"],
+        "related_stances": ["360_heelflip", "fakie_360_heelflip", "switch_360_heelflip"],
+        "component_siblings": ["nollie_360_kickflip", "nollie_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_360_heelflip",
+      "canonical_name": "Switch 360 Heelflip",
+      "aliases": ["sw 360 heel"],
+      "stance": "switch",
+      "base_trick_id": "360_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "switch 360 heelflip; expert level"},
+      "relationships": {
+        "prerequisites": ["switch_heelflip", "switch_360_frontside_shove_it"],
+        "leads_to": ["switch_360_inward_heel"],
+        "related_stances": ["360_heelflip", "fakie_360_heelflip", "nollie_360_heelflip"],
+        "component_siblings": ["switch_360_kickflip", "switch_360_inward_heel"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "360_inward_heel",
+      "canonical_name": "360 Inward Heel",
+      "aliases": ["360 inward heelflip", "bs 360 heelflip"],
+      "stance": "regular",
+      "base_trick_id": "360_inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "heelflip with backside 360 board rotation; elite level"},
+      "relationships": {
+        "prerequisites": ["inward_heel", "360_heelflip"],
+        "leads_to": ["fakie_360_inward_heel", "nollie_360_inward_heel", "switch_360_inward_heel"],
+        "related_stances": ["fakie_360_inward_heel", "nollie_360_inward_heel", "switch_360_inward_heel"],
+        "component_siblings": ["360_hardflip", "360_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_360_inward_heel",
+      "canonical_name": "Fakie 360 Inward Heel",
+      "aliases": ["fakie 360 inward heel"],
+      "stance": "fakie",
+      "base_trick_id": "360_inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "fakie 360 inward heel; elite level"},
+      "relationships": {
+        "prerequisites": ["fakie_inward_heel", "fakie_360_heelflip"],
+        "leads_to": [],
+        "related_stances": ["360_inward_heel", "nollie_360_inward_heel", "switch_360_inward_heel"],
+        "component_siblings": ["fakie_360_hardflip", "fakie_360_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_360_inward_heel",
+      "canonical_name": "Nollie 360 Inward Heel",
+      "aliases": ["nollie 360 inward heel"],
+      "stance": "nollie",
+      "base_trick_id": "360_inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.0, "scale": "1-10", "notes": "elite level; extremely rare"},
+      "relationships": {
+        "prerequisites": ["nollie_inward_heel", "nollie_360_heelflip"],
+        "leads_to": [],
+        "related_stances": ["360_inward_heel", "fakie_360_inward_heel", "switch_360_inward_heel"],
+        "component_siblings": ["nollie_360_hardflip", "nollie_360_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": "rarely attempted in competition"
+    },
+    {
+      "trick_id": "switch_360_inward_heel",
+      "canonical_name": "Switch 360 Inward Heel",
+      "aliases": ["sw 360 inward heel"],
+      "stance": "switch",
+      "base_trick_id": "360_inward_heel",
+      "components": {"flip_type": "heelflip", "scoop_direction": "backside", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.5, "scale": "1-10", "notes": "elite level; extremely rare"},
+      "relationships": {
+        "prerequisites": ["switch_inward_heel", "switch_360_heelflip"],
+        "leads_to": [],
+        "related_stances": ["360_inward_heel", "fakie_360_inward_heel", "nollie_360_inward_heel"],
+        "component_siblings": ["switch_360_hardflip", "switch_360_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "360_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.0, "switch": 1.5},
+      "berrics_legal": true,
+      "notes": "elite-level, very rarely landed"
+    },
+    {
+      "trick_id": "double_heelflip",
+      "canonical_name": "Double Heelflip",
+      "aliases": ["double heel", "dbl heelflip"],
+      "stance": "regular",
+      "base_trick_id": "double_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "board heelflips twice; requires significant height"},
+      "relationships": {
+        "prerequisites": ["heelflip"],
+        "leads_to": ["fakie_double_heelflip", "nollie_double_heelflip", "switch_double_heelflip"],
+        "related_stances": ["fakie_double_heelflip", "nollie_double_heelflip", "switch_double_heelflip"],
+        "component_siblings": ["double_kickflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_double_heelflip",
+      "canonical_name": "Fakie Double Heelflip",
+      "aliases": ["fakie dbl heel"],
+      "stance": "fakie",
+      "base_trick_id": "double_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "double heelflip from fakie"},
+      "relationships": {
+        "prerequisites": ["fakie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["double_heelflip", "nollie_double_heelflip", "switch_double_heelflip"],
+        "component_siblings": ["fakie_double_kickflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_double_heelflip",
+      "canonical_name": "Nollie Double Heelflip",
+      "aliases": ["nollie dbl heel"],
+      "stance": "nollie",
+      "base_trick_id": "double_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "nollie double heelflip; elite level"},
+      "relationships": {
+        "prerequisites": ["nollie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["double_heelflip", "fakie_double_heelflip", "switch_double_heelflip"],
+        "component_siblings": ["nollie_double_kickflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_double_heelflip",
+      "canonical_name": "Switch Double Heelflip",
+      "aliases": ["sw dbl heel"],
+      "stance": "switch",
+      "base_trick_id": "double_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 2},
+      "difficulty": {"score": 8.5, "scale": "1-10", "notes": "switch double heelflip; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_heelflip"],
+        "leads_to": [],
+        "related_stances": ["double_heelflip", "fakie_double_heelflip", "nollie_double_heelflip"],
+        "component_siblings": ["switch_double_kickflip"]
+      },
+      "category": "double_flip",
+      "sub_category": "double_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "late_heelflip",
+      "canonical_name": "Late Heelflip",
+      "aliases": ["late heel"],
+      "stance": "regular",
+      "base_trick_id": "late_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "heelflip initiated after peak of ollie"},
+      "relationships": {
+        "prerequisites": ["heelflip"],
+        "leads_to": ["fakie_late_heelflip", "nollie_late_heelflip", "switch_late_heelflip"],
+        "related_stances": ["fakie_late_heelflip", "nollie_late_heelflip", "switch_late_heelflip"],
+        "component_siblings": ["late_kickflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_late_heelflip",
+      "canonical_name": "Fakie Late Heelflip",
+      "aliases": ["fakie late heel"],
+      "stance": "fakie",
+      "base_trick_id": "late_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "fakie late heelflip"},
+      "relationships": {
+        "prerequisites": ["fakie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["late_heelflip", "nollie_late_heelflip", "switch_late_heelflip"],
+        "component_siblings": ["fakie_late_kickflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_late_heelflip",
+      "canonical_name": "Nollie Late Heelflip",
+      "aliases": ["nollie late heel"],
+      "stance": "nollie",
+      "base_trick_id": "late_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "nollie late heelflip; expert level"},
+      "relationships": {
+        "prerequisites": ["nollie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["late_heelflip", "fakie_late_heelflip", "switch_late_heelflip"],
+        "component_siblings": ["nollie_late_kickflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_late_heelflip",
+      "canonical_name": "Switch Late Heelflip",
+      "aliases": ["sw late heel"],
+      "stance": "switch",
+      "base_trick_id": "late_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": true, "flip_count": 1},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "switch late heelflip; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_heelflip"],
+        "leads_to": [],
+        "related_stances": ["late_heelflip", "fakie_late_heelflip", "nollie_late_heelflip"],
+        "component_siblings": ["switch_late_kickflip"]
+      },
+      "category": "late_trick",
+      "sub_category": "late_heelflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "backside_big_spin",
+      "canonical_name": "Backside Big Spin",
+      "aliases": ["bs big spin", "big spin"],
+      "stance": "regular",
+      "base_trick_id": "backside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "bs 360 board + fs 180 body rotation"},
+      "relationships": {
+        "prerequisites": ["360_shove_it", "fs_180"],
+        "leads_to": ["big_spin_kickflip", "fakie_backside_big_spin", "nollie_backside_big_spin", "switch_backside_big_spin"],
+        "related_stances": ["fakie_backside_big_spin", "nollie_backside_big_spin", "switch_backside_big_spin"],
+        "component_siblings": ["frontside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "frontside_big_spin",
+      "canonical_name": "Frontside Big Spin",
+      "aliases": ["fs big spin"],
+      "stance": "regular",
+      "base_trick_id": "frontside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "fs 360 board + bs 180 body rotation"},
+      "relationships": {
+        "prerequisites": ["360_frontside_shove_it", "bs_180"],
+        "leads_to": ["big_spin_heelflip", "fakie_frontside_big_spin", "nollie_frontside_big_spin", "switch_frontside_big_spin"],
+        "related_stances": ["fakie_frontside_big_spin", "nollie_frontside_big_spin", "switch_frontside_big_spin"],
+        "component_siblings": ["backside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_backside_big_spin",
+      "canonical_name": "Fakie Backside Big Spin",
+      "aliases": ["fakie bs big spin"],
+      "stance": "fakie",
+      "base_trick_id": "backside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 4.5, "scale": "1-10", "notes": "fakie bs big spin"},
+      "relationships": {
+        "prerequisites": ["fakie_360_shove_it", "fakie_fs_180"],
+        "leads_to": ["fakie_big_spin_kickflip"],
+        "related_stances": ["backside_big_spin", "nollie_backside_big_spin", "switch_backside_big_spin"],
+        "component_siblings": ["fakie_frontside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_frontside_big_spin",
+      "canonical_name": "Fakie Frontside Big Spin",
+      "aliases": ["fakie fs big spin"],
+      "stance": "fakie",
+      "base_trick_id": "frontside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 5.0, "scale": "1-10", "notes": "fakie fs big spin"},
+      "relationships": {
+        "prerequisites": ["fakie_360_frontside_shove_it", "fakie_bs_180"],
+        "leads_to": ["fakie_big_spin_heelflip"],
+        "related_stances": ["frontside_big_spin", "nollie_frontside_big_spin", "switch_frontside_big_spin"],
+        "component_siblings": ["fakie_backside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_backside_big_spin",
+      "canonical_name": "Nollie Backside Big Spin",
+      "aliases": ["nollie bs big spin"],
+      "stance": "nollie",
+      "base_trick_id": "backside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 6.0, "scale": "1-10", "notes": "nollie bs big spin"},
+      "relationships": {
+        "prerequisites": ["nollie_360_shove_it", "nollie_fs_180"],
+        "leads_to": ["nollie_big_spin_kickflip"],
+        "related_stances": ["backside_big_spin", "fakie_backside_big_spin", "switch_backside_big_spin"],
+        "component_siblings": ["nollie_frontside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_frontside_big_spin",
+      "canonical_name": "Nollie Frontside Big Spin",
+      "aliases": ["nollie fs big spin"],
+      "stance": "nollie",
+      "base_trick_id": "frontside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "nollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "nollie fs big spin"},
+      "relationships": {
+        "prerequisites": ["nollie_360_frontside_shove_it", "nollie_bs_180"],
+        "leads_to": ["nollie_big_spin_heelflip"],
+        "related_stances": ["frontside_big_spin", "fakie_frontside_big_spin", "switch_frontside_big_spin"],
+        "component_siblings": ["nollie_backside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_backside_big_spin",
+      "canonical_name": "Switch Backside Big Spin",
+      "aliases": ["sw bs big spin"],
+      "stance": "switch",
+      "base_trick_id": "backside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "switch bs big spin"},
+      "relationships": {
+        "prerequisites": ["switch_360_shove_it", "switch_fs_180"],
+        "leads_to": ["switch_big_spin_kickflip"],
+        "related_stances": ["backside_big_spin", "fakie_backside_big_spin", "nollie_backside_big_spin"],
+        "component_siblings": ["switch_frontside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_frontside_big_spin",
+      "canonical_name": "Switch Frontside Big Spin",
+      "aliases": ["sw fs big spin"],
+      "stance": "switch",
+      "base_trick_id": "frontside_big_spin",
+      "components": {"flip_type": "none", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 0},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "switch fs big spin"},
+      "relationships": {
+        "prerequisites": ["switch_360_frontside_shove_it", "switch_bs_180"],
+        "leads_to": ["switch_big_spin_heelflip"],
+        "related_stances": ["frontside_big_spin", "fakie_frontside_big_spin", "nollie_frontside_big_spin"],
+        "component_siblings": ["switch_backside_big_spin"]
+      },
+      "category": "shove_trick",
+      "sub_category": "big_spin_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "big_spin_kickflip",
+      "canonical_name": "Big Spin Kickflip",
+      "aliases": ["big flip", "big spin flip"],
+      "stance": "regular",
+      "base_trick_id": "big_spin_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "bs big spin with kickflip; demanding coordination"},
+      "relationships": {
+        "prerequisites": ["backside_big_spin", "kickflip"],
+        "leads_to": ["fakie_big_spin_kickflip", "nollie_big_spin_kickflip", "switch_big_spin_kickflip"],
+        "related_stances": ["fakie_big_spin_kickflip", "nollie_big_spin_kickflip", "switch_big_spin_kickflip"],
+        "component_siblings": ["big_spin_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_big_spin_kickflip",
+      "canonical_name": "Fakie Big Spin Kickflip",
+      "aliases": ["fakie big flip"],
+      "stance": "fakie",
+      "base_trick_id": "big_spin_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.0, "scale": "1-10", "notes": "fakie big spin kickflip"},
+      "relationships": {
+        "prerequisites": ["fakie_backside_big_spin", "fakie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_kickflip", "nollie_big_spin_kickflip", "switch_big_spin_kickflip"],
+        "component_siblings": ["fakie_big_spin_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_big_spin_kickflip",
+      "canonical_name": "Nollie Big Spin Kickflip",
+      "aliases": ["nollie big flip"],
+      "stance": "nollie",
+      "base_trick_id": "big_spin_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.5, "scale": "1-10", "notes": "nollie big spin kickflip; elite level"},
+      "relationships": {
+        "prerequisites": ["nollie_backside_big_spin", "nollie_kickflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_kickflip", "fakie_big_spin_kickflip", "switch_big_spin_kickflip"],
+        "component_siblings": ["nollie_big_spin_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_big_spin_kickflip",
+      "canonical_name": "Switch Big Spin Kickflip",
+      "aliases": ["sw big flip"],
+      "stance": "switch",
+      "base_trick_id": "big_spin_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "backside", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.0, "scale": "1-10", "notes": "switch big spin kickflip; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_backside_big_spin", "switch_kickflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_kickflip", "fakie_big_spin_kickflip", "nollie_big_spin_kickflip"],
+        "component_siblings": ["switch_big_spin_heelflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "big_spin_heelflip",
+      "canonical_name": "Big Spin Heelflip",
+      "aliases": ["big heel"],
+      "stance": "regular",
+      "base_trick_id": "big_spin_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "fs big spin with heelflip"},
+      "relationships": {
+        "prerequisites": ["frontside_big_spin", "heelflip"],
+        "leads_to": ["fakie_big_spin_heelflip", "nollie_big_spin_heelflip", "switch_big_spin_heelflip"],
+        "related_stances": ["fakie_big_spin_heelflip", "nollie_big_spin_heelflip", "switch_big_spin_heelflip"],
+        "component_siblings": ["big_spin_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "fakie_big_spin_heelflip",
+      "canonical_name": "Fakie Big Spin Heelflip",
+      "aliases": ["fakie big heel"],
+      "stance": "fakie",
+      "base_trick_id": "big_spin_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 7.5, "scale": "1-10", "notes": "fakie big spin heelflip"},
+      "relationships": {
+        "prerequisites": ["fakie_frontside_big_spin", "fakie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_heelflip", "nollie_big_spin_heelflip", "switch_big_spin_heelflip"],
+        "component_siblings": ["fakie_big_spin_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_big_spin_heelflip",
+      "canonical_name": "Nollie Big Spin Heelflip",
+      "aliases": ["nollie big heel"],
+      "stance": "nollie",
+      "base_trick_id": "big_spin_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.0, "scale": "1-10", "notes": "nollie big spin heelflip; elite level"},
+      "relationships": {
+        "prerequisites": ["nollie_frontside_big_spin", "nollie_heelflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_heelflip", "fakie_big_spin_heelflip", "switch_big_spin_heelflip"],
+        "component_siblings": ["nollie_big_spin_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "switch_big_spin_heelflip",
+      "canonical_name": "Switch Big Spin Heelflip",
+      "aliases": ["sw big heel"],
+      "stance": "switch",
+      "base_trick_id": "big_spin_heelflip",
+      "components": {"flip_type": "heelflip", "scoop_direction": "frontside", "body_rotation_deg": 180, "body_rotation_direction": "backside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 9.5, "scale": "1-10", "notes": "switch big spin heelflip; elite level"},
+      "relationships": {
+        "prerequisites": ["switch_frontside_big_spin", "switch_heelflip"],
+        "leads_to": [],
+        "related_stances": ["big_spin_heelflip", "fakie_big_spin_heelflip", "nollie_big_spin_heelflip"],
+        "component_siblings": ["switch_big_spin_kickflip"]
+      },
+      "category": "flip_trick",
+      "sub_category": "big_spin_flip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "casper_flip",
+      "canonical_name": "Casper Flip",
+      "aliases": ["casper"],
+      "stance": "regular",
+      "base_trick_id": "casper_flip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "board flips to casper and back; unique foot placement mechanics"},
+      "relationships": {
+        "prerequisites": ["ollie"],
+        "leads_to": ["fakie_casper_flip", "nollie_casper_flip", "switch_casper_flip"],
+        "related_stances": ["fakie_casper_flip", "nollie_casper_flip", "switch_casper_flip"],
+        "component_siblings": []
+      },
+      "category": "tech_trick",
+      "sub_category": "casper_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "board flips to casper position and back; standard components do not fully capture the mechanics"
+    },
+    {
+      "trick_id": "fakie_casper_flip",
+      "canonical_name": "Fakie Casper Flip",
+      "aliases": [],
+      "stance": "fakie",
+      "base_trick_id": "casper_flip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 6.5, "scale": "1-10", "notes": "casper flip from fakie stance"},
+      "relationships": {
+        "prerequisites": ["casper_flip", "fakie_ollie"],
+        "leads_to": [],
+        "related_stances": ["casper_flip", "nollie_casper_flip", "switch_casper_flip"],
+        "component_siblings": []
+      },
+      "category": "tech_trick",
+      "sub_category": "casper_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": ""
+    },
+    {
+      "trick_id": "nollie_casper_flip",
+      "canonical_name": "Nollie Casper Flip",
+      "aliases": [],
+      "stance": "nollie",
+      "base_trick_id": "casper_flip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "nollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.0, "scale": "1-10", "notes": "casper flip from nollie; very rarely seen"},
+      "relationships": {
+        "prerequisites": ["casper_flip", "nollie"],
+        "leads_to": [],
+        "related_stances": ["casper_flip", "fakie_casper_flip", "switch_casper_flip"],
+        "component_siblings": []
+      },
+      "category": "tech_trick",
+      "sub_category": "casper_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "very rarely seen in competition"
+    },
+    {
+      "trick_id": "switch_casper_flip",
+      "canonical_name": "Switch Casper Flip",
+      "aliases": ["sw casper flip"],
+      "stance": "switch",
+      "base_trick_id": "casper_flip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 0, "body_rotation_direction": null, "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 8.5, "scale": "1-10", "notes": "casper flip in switch stance; very rarely seen"},
+      "relationships": {
+        "prerequisites": ["casper_flip", "switch_ollie"],
+        "leads_to": [],
+        "related_stances": ["casper_flip", "fakie_casper_flip", "nollie_casper_flip"],
+        "component_siblings": []
+      },
+      "category": "tech_trick",
+      "sub_category": "casper_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "very rarely seen in competition"
+    },
+    {
+      "trick_id": "half_cab_kickflip",
+      "canonical_name": "Half Cab Kickflip",
+      "aliases": ["half cab flip", "fakie fs 180 kickflip"],
+      "stance": "fakie",
+      "base_trick_id": "half_cab_kickflip",
+      "components": {"flip_type": "kickflip", "scoop_direction": "none", "body_rotation_deg": 180, "body_rotation_direction": "frontside", "pop_type": "ollie", "is_late": false, "flip_count": 1},
+      "difficulty": {"score": 5.5, "scale": "1-10", "notes": "fakie frontside 180 combined with kickflip"},
+      "relationships": {
+        "prerequisites": ["fakie_fs_180", "kickflip"],
+        "leads_to": [],
+        "related_stances": [],
+        "component_siblings": []
+      },
+      "category": "flip_trick",
+      "sub_category": "kickflip_variant",
+      "stance_difficulty_modifier": {"regular": 0.0, "fakie": 0.0, "nollie": 1.5, "switch": 2.0},
+      "berrics_legal": true,
+      "notes": "distinct from fakie hardflip; body rotates 180 frontside while board kickflips"
+    }
+  ]
+}
